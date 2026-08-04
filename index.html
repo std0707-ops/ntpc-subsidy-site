@@ -1,218 +1,231 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="新北市補助資訊專區範例網站，提供補助資格、申請流程、下載專區與常見問題。" />
-  <title>新北市補助資訊專區</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="整合新北市機車管制及汰舊換新補助資訊網與官方補助作業要點，圖解 115 年電動二輪車補助金額、資格、文件及申請流程。">
+  <meta name="theme-color" content="#082f3e">
+  <title>115 年新北電動二輪車補助｜圖解申請指南</title>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="回到首頁">
-      <span class="brand-mark">新</span>
-      <span class="brand-text">新北市補助資訊專區</span>
+      <span class="brand-icon" aria-hidden="true">⚡</span>
+      <span><b>新北機車補助行動</b><small>115 年補助圖解指南</small></span>
     </a>
-
-    <button class="menu-toggle" aria-label="開啟選單" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav class="nav" aria-label="主選單">
-      <a href="#about">政策說明</a>
-      <a href="#subsidy">補助重點</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">選單</button>
+    <nav id="main-nav" aria-label="主要選單">
+      <a href="#amount">補助金額</a>
+      <a href="#eligibility">申請資格</a>
       <a href="#process">申請流程</a>
-      <a href="#download">下載專區</a>
-      <a href="#faq">常見問題</a>
-      <a class="nav-cta" href="#contact">聯絡資訊</a>
+      <a href="#documents">文件清單</a>
+      <a href="#guidelines">官方要點</a>
+      <a class="nav-button" href="https://motor.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">官方申請網站 ↗</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">New Taipei City Subsidy Portal</p>
-        <h1>補助資訊一次看懂，申請流程更清楚</h1>
-        <p class="hero-desc">
-          提供補助對象、補助額度、申請流程、應備文件與常見問題，協助民眾快速掌握申請重點。
-        </p>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW TAIPEI · E-MOBILITY 2026</p>
+        <h1>汰舊換新，<br><em>地球開心。</em></h1>
+        <p>115 年新北市電動二輪車補助，從金額、資格到文件，一頁看懂再申請。</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#process">查看申請流程</a>
-          <a class="btn secondary" href="#download">下載申請表單</a>
+          <a class="button primary" href="#amount">立即試算補助基準 ↓</a>
+          <a class="button ghost" href="https://motor.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">前往官方網站 ↗</a>
+        </div>
+        <div class="deadline-strip">
+          <div><span>第一階段申請截止</span><b>115.12.31</b></div>
+          <i aria-hidden="true">→</i>
+          <div><span>第二階段申請截止</span><b>116.01.10</b></div>
         </div>
       </div>
+      <figure class="hero-art">
+        <img src="assets/images/official-hero.jpg" alt="新北市環保局汰舊換新地球開心官方主視覺">
+        <figcaption>官方網站主視覺</figcaption>
+      </figure>
+    </section>
 
-      <div class="hero-card" aria-label="補助重點摘要">
-        <div class="status-pill">受理中</div>
-        <h2>補助申請重點</h2>
-        <ul>
-          <li><strong>申請對象：</strong>符合公告資格之車主或申請人</li>
-          <li><strong>申請期間：</strong>依公告期間受理，額滿為止</li>
-          <li><strong>申請方式：</strong>線上申請或紙本送件</li>
-          <li><strong>審核通知：</strong>由承辦單位依序審查通知</li>
-        </ul>
+    <aside class="update-note">
+      <span class="info-icon" aria-hidden="true">i</span>
+      <p><b>資料時點</b>　本頁整理 115 年公告與補助作業要點；剩餘名額為 <strong>2026-08-04</strong> 查詢快照，會隨申請進度變動。</p>
+      <a href="https://motor.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">查看即時名額 ↗</a>
+    </aside>
+
+    <section class="quota section" aria-labelledby="quota-title">
+      <div class="section-intro">
+        <p class="kicker">LIVE SNAPSHOT</p>
+        <h2 id="quota-title">先看名額，<br>再安排申請</h2>
+        <p>以下為官方首頁於查詢日顯示的數字。名額用罄即停止，實際受理仍以官方系統為準。</p>
+      </div>
+      <div class="quota-grid">
+        <article class="quota-card coral"><span>雙汰舊補助</span><b>659<small>名</small></b><p>官方首頁剩餘名額</p></article>
+        <article class="quota-card lime"><span>新購電動機車加碼</span><b>6,778<small>名</small></b><p>官方首頁剩餘名額</p></article>
+        <article class="quota-card blue"><span>汰舊換購加碼</span><b>5,270<small>名</small></b><p>一至五期車種頁面顯示</p></article>
+        <article class="quota-card navy"><span>早鳥方案</span><b>1,770<small>名</small></b><p>115 年早鳥 10,000 元</p></article>
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="calculator section" id="amount" aria-labelledby="calc-title">
+      <div class="section-heading light">
+        <div><p class="kicker">BASE SUBSIDY FINDER</p><h2 id="calc-title">你的新北市補助<br>基準是多少？</h2></div>
+        <p>依官方 115 年金額表整理。此工具僅顯示新北市環保局的基本補助，不含其他機關補助、早鳥及雙汰舊加碼。</p>
+      </div>
+      <div class="calc-layout">
+        <form class="calc-form" aria-label="補助基準試算">
+          <fieldset>
+            <legend><span>01</span> 選擇申請項目</legend>
+            <label><input type="radio" name="program" value="new" checked><span>新購電動機車</span></label>
+            <label><input type="radio" name="program" value="p13"><span>淘汰一至三期換購電動機車</span></label>
+            <label><input type="radio" name="program" value="p4"><span>淘汰四期換購電動機車</span></label>
+            <label><input type="radio" name="program" value="p5"><span>淘汰五期換購電動機車</span></label>
+            <label><input type="radio" name="program" value="micro"><span>一至三期換購微電車／電輔車</span></label>
+          </fieldset>
+          <fieldset id="vehicle-fieldset">
+            <legend><span>02</span> 選擇電動機車等級</legend>
+            <label><input type="radio" name="vehicle" value="heavy" checked><span>重型</span></label>
+            <label><input type="radio" name="vehicle" value="light"><span>輕型／小型輕型</span></label>
+          </fieldset>
+          <fieldset>
+            <legend><span>03</span> 申請人身分</legend>
+            <label><input type="radio" name="identity" value="general" checked><span>一般民眾</span></label>
+            <label><input type="radio" name="identity" value="low"><span>中低收入戶</span></label>
+          </fieldset>
+        </form>
+        <output class="calc-result" aria-live="polite">
+          <p>新北市環保局基本補助</p>
+          <strong id="result-amount">4,000<small>元</small></strong>
+          <h3 id="result-title">新購重型電動機車・一般民眾</h3>
+          <div class="result-notes">
+            <span id="quota-note">年度名額上限 7,000 名；中低收入戶不受名額限制。</span>
+            <span id="bonus-note">新購方案不提供早鳥或雙汰舊加碼。</span>
+          </div>
+          <p class="calc-caution">這不是最終核定金額。其他單位補助與加碼須符合個別條件，且依申請順序、剩餘名額及官方審查結果辦理。</p>
+        </output>
+      </div>
+    </section>
+
+    <section class="official-table section" aria-labelledby="table-title">
       <div class="section-heading">
-        <p class="eyebrow">About</p>
-        <h2>政策說明</h2>
-        <p>
-          為鼓勵民眾汰換高污染車輛、降低移動污染源排放，透過補助措施與申請流程簡化，提升民眾參與意願，並兼顧空氣品質改善與低碳運具推廣。
-        </p>
+        <div><p class="kicker">OFFICIAL CHART</p><h2 id="table-title">115 年完整補助金額表</h2></div>
+        <p>保留官方表格，可核對車型、出廠日期、新北市補助、加碼名額，以及環境部與經濟部的其他補助資訊。</p>
+      </div>
+      <figure>
+        <img src="assets/images/official-subsidy-table.png" alt="115 年度新北市政府環境保護局電動二輪車補助金額一覽表">
+        <figcaption><span>官方公告圖表</span><p>表格中的其他單位補助須向各該單位申請；詳細資格與金額以主管機關最新公告為準。</p></figcaption>
+      </figure>
+    </section>
+
+    <section class="eligibility section" id="eligibility" aria-labelledby="eligibility-title">
+      <div class="eligibility-title-block">
+        <p class="kicker">ELIGIBILITY CHECK</p>
+        <h2 id="eligibility-title">先通過這 4 道門檻</h2>
+        <p>依補助作業要點整理。個人原則上每人限申請一輛；公司法人另有事先提報購車需求計畫的例外程序。</p>
+      </div>
+      <div class="eligibility-grid">
+        <article><span>01</span><div class="eligibility-icon">18+</div><h3>年滿 18 歲</h3><p>申請人須為中華民國國民；外籍人士不在本補助對象內。</p></article>
+        <article><span>02</span><div class="eligibility-icon">新北</div><h3>設籍滿一年</h3><p>個人須設籍新北市一年以上；商號、合夥或法人須登記設立於新北市。</p></article>
+        <article><span>03</span><div class="eligibility-icon">1 台</div><h3>未曾申請</h3><p>每人以申請一輛電動二輪車為限，且須未曾申請本項補助。</p></article>
+        <article><span>04</span><div class="eligibility-icon">10 年</div><h3>汰舊車齡</h3><p>申請汰舊換購者，老舊燃油機車須出廠滿十年以上。</p></article>
+      </div>
+      <div class="not-eligible">
+        <b>不得申請</b>
+        <p>公務機關、公立學校、公營事業；已廢止、解散、歇業或清算中的事業／法人；電動二輪車整車或零組件生產、銷售商；將新車用於租賃或共享者；外籍人士。</p>
       </div>
     </section>
 
-    <section class="section highlight" id="subsidy">
+    <section class="process section" id="process" aria-labelledby="process-title">
+      <div class="section-heading light">
+        <div><p class="kicker">ONLINE APPLICATION</p><h2 id="process-title">全程線上，分兩階段完成</h2></div>
+        <p>第一階段先審資格；通過後取得受理編號與申請期限，再依期限完成後續申請。逾期可能取消資格並須重新排隊。</p>
+      </div>
+      <ol class="timeline">
+        <li><span>01</span><div class="timeline-visual"><b>資格</b><i>✓</i></div><div><h3>選擇方案並送第一階段</h3><p>依新購或汰舊車期別選擇正確入口，填寫基本資料並上傳資格證明。</p></div></li>
+        <li><span>02</span><div class="timeline-visual"><b>編號</b><i>#</i></div><div><h3>等待資格審查</h3><p>資格通過後，環保局發給受理編號與第二階段申請期限。</p></div></li>
+        <li><span>03</span><div class="timeline-visual"><b>文件</b><i>▤</i></div><div><h3>期限內完成第二階段</h3><p>依車種與身分上傳發票、行照、切結書、匯款帳戶等完整資料。</p></div></li>
+        <li><span>04</span><div class="timeline-visual"><b>撥款</b><i>→</i></div><div><h3>查詢進度與等候匯款</h3><p>補助以電匯方式匯入指定帳戶，匯款手續費自補助金額中扣除。</p></div></li>
+      </ol>
+      <div class="deadline-card">
+        <div><span>FIRST STAGE</span><b>2026.12.31</b><p>第一階段申請截止</p></div>
+        <i aria-hidden="true">→</i>
+        <div><span>SECOND STAGE</span><b>2027.01.10</b><p>第二階段申請截止</p></div>
+      </div>
+    </section>
+
+    <section class="documents section" id="documents" aria-labelledby="documents-title">
+      <div class="document-art" aria-hidden="true">
+        <div class="paper back"></div>
+        <div class="paper front"><span>ONLINE</span><h3>申請文件</h3><i></i><i></i><i></i><b>✓</b></div>
+      </div>
+      <div class="document-content">
+        <p class="kicker">DOCUMENT CHECKLIST</p>
+        <h2 id="documents-title">一般申請必備文件</h2>
+        <div class="checklist">
+          <details open><summary><span>01</span>身分與設籍證明<i>＋</i></summary><p>身分證明影本，以及三個月內開立的遷徙紀錄證明書；事業或法人提供三個月內商工登記公示資料。</p></details>
+          <details><summary><span>02</span>購車發票或收據<i>＋</i></summary><p>須註明申請人姓名及車牌號碼；電動輔助自行車註明車架號碼。無法登錄者由開票公司或經銷商手寫並加蓋發票章。</p></details>
+          <details><summary><span>03</span>行照與切結文件<i>＋</i></summary><p>依法應掛牌的車型上傳行車執照，並準備切結聲明領據欄及購買電動二輪車切結書。</p></details>
+          <details><summary><span>04</span>指定匯款帳戶<i>＋</i></summary><p>提供申請人匯款帳戶；委託代領時另附領款委託書及受託人帳戶資料。</p></details>
+        </div>
+        <div class="invoice-note"><b>重要</b><p>開立購車統一發票的商業須在新北市辦理商業登記；購車日期以統一發票開立日期為準。</p></div>
+      </div>
+    </section>
+
+    <section class="special section" aria-labelledby="special-title">
       <div class="section-heading">
-        <p class="eyebrow">Key Information</p>
-        <h2>補助重點</h2>
+        <div><p class="kicker">SPECIAL CASES</p><h2 id="special-title">特殊情況，要多準備什麼？</h2></div>
+        <p>以下只列常見類型；完整文件仍應依官方要點、系統欄位及承辦人通知為準。</p>
       </div>
-
-      <div class="info-grid">
-        <article class="info-card">
-          <span class="icon">01</span>
-          <h3>申請對象</h3>
-          <p>設籍或符合公告條件之車主，並完成指定汰換或改善項目。</p>
-        </article>
-        <article class="info-card">
-          <span class="icon">02</span>
-          <h3>補助額度</h3>
-          <p>依車種、汰換項目與公告內容核定，實際金額以最新公告為準。</p>
-        </article>
-        <article class="info-card">
-          <span class="icon">03</span>
-          <h3>應備文件</h3>
-          <p>申請表、身分證明、車籍資料、撥款帳戶及其他佐證文件。</p>
-        </article>
-        <article class="info-card">
-          <span class="icon">04</span>
-          <h3>審核方式</h3>
-          <p>由承辦單位依收件順序及文件完整性進行審查與通知。</p>
-        </article>
+      <div class="special-grid">
+        <article><span>車主不同</span><h3>新、舊車主不是同一人</h3><p>另附雙方共同申請切結書，以及舊車車主的身分或登記證明，由新車車主提出申請。</p></article>
+        <article><span>微電／電輔</span><h3>換購電動輔助自行車</h3><p>另附整車照片、車架號碼照片或拓印紀錄表，以及車架號碼切結書。</p></article>
+        <article><span>代領</span><h3>委託他人領款</h3><p>另附領款委託書與受託人的匯款帳戶資料。</p></article>
+        <article><span>中低收入</span><h3>申請加碼資格</h3><p>提供新北市區公所核發的有效證明，且發票日期須位於證明有效期間內。</p></article>
+        <article><span>繼承</span><h3>新車或舊車車主死亡</h3><p>另附法定繼承人資料表，以及全體法定繼承人同意簽名或蓋章文件。</p></article>
+        <article><span>國旅卡</span><h3>使用國民旅遊卡購買</h3><p>另附未重複申請休假補助切結書。</p></article>
       </div>
     </section>
 
-    <section class="section" id="process">
+    <section class="lookup section" aria-labelledby="lookup-title">
+      <div class="lookup-copy">
+        <p class="kicker">APPLICATION LOOKUP</p>
+        <h2 id="lookup-title">查進度前，先確認輸入格式</h2>
+        <p>本站不蒐集也不代填個人資料。請至官方網站使用查詢功能。</p>
+        <a class="button primary" href="https://motor.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">前往官方進度查詢 ↗</a>
+      </div>
+      <div class="lookup-cards">
+        <div><span>查詢方式 1</span><h3>已有車號／車架</h3><p>輸入完整車牌或車架號碼、身分證／統編末四碼，以及 5 位英數驗證碼。</p><small>車牌須包含「-」，例如 AAA-001。</small></div>
+        <div><span>查詢方式 2</span><h3>尚未取得受理編號</h3><p>輸入身分證／統編末四碼、申請人出生年月日及驗證碼，查詢第一階段受理編號。</p><small>個人填車主身分證；公司填統一編號。</small></div>
+      </div>
+    </section>
+
+    <section class="guidelines section" id="guidelines" aria-labelledby="guidelines-title">
       <div class="section-heading">
-        <p class="eyebrow">Process</p>
-        <h2>申請流程</h2>
-        <p>建議民眾於送件前先確認資格與文件完整性，可減少補件與審核時間。</p>
+        <div><p class="kicker">OFFICIAL GUIDELINES</p><h2 id="guidelines-title">3 頁官方補助作業要點</h2></div>
+        <p>點選頁次可查看完整原始頁面。網站摘要為方便閱讀的整理，法律與申請效力仍以官方文件為準。</p>
       </div>
-
-      <div class="timeline">
-        <div class="step">
-          <span>1</span>
-          <h3>確認資格</h3>
-          <p>確認車籍、汰換條件及公告補助對象。</p>
-        </div>
-        <div class="step">
-          <span>2</span>
-          <h3>準備文件</h3>
-          <p>備妥申請表、證明文件及撥款資料。</p>
-        </div>
-        <div class="step">
-          <span>3</span>
-          <h3>提出申請</h3>
-          <p>依規定以線上或紙本方式送件。</p>
-        </div>
-        <div class="step">
-          <span>4</span>
-          <h3>審核通知</h3>
-          <p>承辦單位審查後通知結果或補件。</p>
-        </div>
-        <div class="step">
-          <span>5</span>
-          <h3>撥款完成</h3>
-          <p>審核通過後依程序辦理撥款。</p>
+      <div class="viewer">
+        <figure><img id="guideline-image" src="assets/guidelines/page-1.jpg" alt="補助作業要點第 1 頁：目的、申請對象、車型定義與申請數量"><figcaption><span id="guideline-caption">第 1 頁・資格與車型</span><a href="assets/docs/official-guidelines.pdf" target="_blank">開啟完整 PDF ↗</a></figcaption></figure>
+        <div class="page-buttons" role="group" aria-label="選擇官方文件頁次">
+          <button class="page-button active" type="button" data-page="1" aria-pressed="true"><b>01</b><span>資格與車型</span></button>
+          <button class="page-button" type="button" data-page="2" aria-pressed="false"><b>02</b><span>申請文件</span></button>
+          <button class="page-button" type="button" data-page="3" aria-pressed="false"><b>03</b><span>特殊文件與撥款</span></button>
         </div>
       </div>
     </section>
 
-    <section class="section highlight" id="download">
-      <div class="section-heading">
-        <p class="eyebrow">Downloads</p>
-        <h2>下載專區</h2>
-        <p>以下檔案為範例連結，可改成實際 PDF、Word 或 Excel 檔案。</p>
-      </div>
-
-      <div class="download-list">
-        <a href="#" class="download-item">
-          <span>PDF</span>
-          <div>
-            <h3>補助申請須知</h3>
-            <p>申請資格、補助項目與注意事項</p>
-          </div>
-        </a>
-        <a href="#" class="download-item">
-          <span>DOC</span>
-          <div>
-            <h3>申請表範本</h3>
-            <p>民眾填寫申請資料使用</p>
-          </div>
-        </a>
-        <a href="#" class="download-item">
-          <span>XLS</span>
-          <div>
-            <h3>應備文件檢核表</h3>
-            <p>送件前自我檢查文件是否齊全</p>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <section class="section" id="faq">
-      <div class="section-heading">
-        <p class="eyebrow">FAQ</p>
-        <h2>常見問題</h2>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">Q1：申請後多久會通知審核結果？</button>
-          <div class="faq-answer">
-            <p>審核時間會依案件量與文件完整性而有所不同，實際結果請以承辦單位通知為準。</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">Q2：文件不齊全可以先送件嗎？</button>
-          <div class="faq-answer">
-            <p>建議先確認文件完整後再送件，可減少補件往返時間。若已送件，承辦單位將依審查結果通知補正。</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">Q3：補助額度是否固定？</button>
-          <div class="faq-answer">
-            <p>補助額度會依公告項目、車種與申請條件不同而有所差異，請以當年度公告內容為準。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2>聯絡資訊</h2>
-        <p>如對申請資格、文件準備或審核進度有疑問，可洽承辦單位。</p>
-      </div>
-      <div class="contact-card">
-        <p><strong>承辦單位：</strong>新北市政府環境保護局</p>
-        <p><strong>服務時間：</strong>週一至週五 08:30－17:30</p>
-        <p><strong>服務電話：</strong>02-0000-0000</p>
-        <p><strong>Email：</strong>service@example.gov.tw</p>
-      </div>
+    <section class="cta-band">
+      <div><p class="kicker">READY TO APPLY</p><h2>先核對、再準備、準時送件。</h2><p>補助預算不足時得不予辦理，建議完成購車規劃後儘早確認官方名額與申請資格。</p></div>
+      <div><a class="button primary" href="https://motor.ntpc.gov.tw/" target="_blank" rel="noopener noreferrer">新北市官方申請網站 ↗</a><a class="button outline" href="https://drive.google.com/file/d/13WGi9aDAFxEWmeNCdl6lHXvTUNAwP_Z4/view" target="_blank" rel="noopener noreferrer">Google Drive 原始文件</a></div>
     </section>
   </main>
 
-  <button class="back-to-top" aria-label="回到頁面頂端">↑</button>
-
-  <footer class="site-footer">
-    <p>© 2026 新北市補助資訊專區｜本網站為靜態網站範本，正式資料請依機關公告為準。</p>
+  <footer>
+    <div><b>新北機車補助行動</b><span>115 年補助圖解指南</span></div>
+    <p>資料來源：新北市機車管制及汰舊換新補助資訊網、補助作業要點。本站為非官方圖解整理，不受理申請、不核定金額，也不蒐集個人資料。</p>
+    <div><b>服務時間</b><span>週一至週五 08:30–12:00、13:30–17:00</span><a href="tel:0229532111">02-2953-2111 分機 1048</a></div>
   </footer>
-
-  <script src="script.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>
